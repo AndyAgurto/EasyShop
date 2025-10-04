@@ -1,0 +1,61 @@
+## Build artifacts
+bin/
+obj/
+
+## VS / Rider / IDE
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+
+## Logs / Dumps
+*.log
+*.ldf
+*.mdf
+*.ndf
+
+## OS Files
+[Dd]esktop.ini
+[Tt]humbs.db
+$RECYCLE.BIN/
+
+## DotNet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+## NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+.nuget/
+packages/
+# (packages folder is not used with PackageReference but kept for safety)
+
+## Coverage / Test
+coverage*
+*.coverage
+*.coveragejson
+TestResult*/
+*.trx
+
+## User secrets / config (exclude if you add secrets later)
+secrets.json
+
+## Resharper / Analyzers
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## Rider
+.idea/
+*.sln.iml
+
+## Other
+*.tmp
+*.temp
+~$*
